@@ -22,4 +22,4 @@ Start in a nested folder and ask **“Where is `formatDate` defined?”** Both c
 | Terminal | Print each match as a path and line number. |
 | Desktop | Open the selected match in context. |
 
-[Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+[Architecture](ARCHITECTURE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [License](LICENSE)
