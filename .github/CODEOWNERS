@@ -1,0 +1,7 @@
+# Review shared architecture and repository policy with a maintainer.
+/.github/ @loyep
+/AGENTS.md @loyep
+/ARCHITECTURE.md @loyep
+/CONTRIBUTING.md @loyep
+/SECURITY.md @loyep
+/docs/adr/ @loyep
