@@ -1,4 +1,8 @@
-<img width="182" alt="Kipray" src="https://raw.githubusercontent.com/kipray/.github/main/assets/wordmark-dark-bg.svg#gh-dark-mode-only"><img width="182" alt="Kipray" src="https://raw.githubusercontent.com/kipray/.github/main/assets/wordmark.svg#gh-light-mode-only">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kipray/.github/main/assets/wordmark-dark-bg.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kipray/.github/main/assets/wordmark.svg">
+  <img width="182" alt="Kipray" src="https://raw.githubusercontent.com/kipray/.github/main/assets/wordmark.svg">
+</picture>
 
 A coding agent for the desktop and terminal. Both clients will use the same agent core.
 
